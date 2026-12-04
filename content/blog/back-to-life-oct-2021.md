@@ -5,10 +5,7 @@ author = "Ashley Nicolson"
 date = "2021-10-21"
 tags = ["depression", "worklife", "desktop", "happiness"]
 categories = ["mental health", "life"]
-[[images]]
-  src = "img/2021/01FJHWFWVHT1PDT6VJP55SW6WY.jpg"
-  alt = "office space oct 2021"
-  stretch = "cover"
+featureimage = "img/2021/01FJHWFWVHT1PDT6VJP55SW6WY.jpg"
 +++
 
 It’s been a bit of a ride since my last update (8 months past) but I’m so happy to say that I’ve enjoyed most of it and I’m in a much better place than I was.

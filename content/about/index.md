@@ -3,7 +3,6 @@ title = "About"
 description = "Who I am, what I do and where am I going..."
 author = "Ashley Nicolson"
 date = "2019-02-28"
-layout = "about"
 +++
 
 ## Who am I?
