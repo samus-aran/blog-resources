@@ -1,0 +1,29 @@
+colorScheme = "blowfish"
+defaultAppearance = "light"
+autoSwitchAppearance = true
+enableSearch = true
+enableCodeCopy = true
+mainSections = ["blog"]
+
+[homepage]
+  layout = "profile"
+  showRecent = true
+  showRecentItems = 3
+  showMoreLink = true
+  showMoreLinkDest = "blog"
+  cardView = true
+
+[article]
+  showDate = true
+  showAuthor = false
+  showHero = true
+  heroStyle = "basic"
+  showReadingTime = true
+  showTableOfContents = true
+  showTaxonomies = true
+  sharingLinks = ["linkedin", "twitter", "facebook", "reddit", "pinterest", "email"]
+
+[list]
+  showCards = true
+  showSummary = true
+  groupByYear = false
