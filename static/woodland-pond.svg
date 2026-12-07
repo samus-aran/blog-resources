@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 176">
+  <defs>
+    <linearGradient id="dusk" x2="0" y2="1">
+      <stop stop-color="#46574f"/>
+      <stop offset="1" stop-color="#99a47c"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#678b76"/>
+      <stop offset="1" stop-color="#315e54"/>
+    </linearGradient>
+    <path id="fir" d="M0 0 16 30H9l14 20H13l16 21H3v11h-6V71h-26l16-21h-10l14-20h-7Z"/>
+    <path id="glint" d="M0-5Q1-1 5 0 1 1 0 5-1 1-5 0-1-1 0-5Z"/>
+  </defs>
+  <path fill="url(#dusk)" d="M0 0h720v176H0z"/>
+  <circle cx="440" cy="46" r="23" fill="#ead5a0"/>
+  <path fill="#718365" d="M0 75Q117 25 211 76T423 76 593 60 720 63v113H0Z"/>
+  <g fill="#4d6b56">
+    <use href="#fir" transform="translate(118 29) scale(.86)"/>
+    <use href="#fir" transform="translate(185 39) scale(.72)"/>
+    <use href="#fir" transform="translate(252 45) scale(.64)"/>
+    <use href="#fir" transform="translate(545 37) scale(.8)"/>
+    <use href="#fir" transform="translate(612 26) scale(.9)"/>
+  </g>
+  <g fill="#29483c">
+    <use href="#fir" transform="translate(19 4) scale(1.43)"/>
+    <use href="#fir" transform="translate(76 32) scale(1.05)"/>
+    <use href="#fir" transform="translate(153 53) scale(.83)"/>
+    <use href="#fir" transform="translate(584 53) scale(.87)"/>
+    <use href="#fir" transform="translate(662 31) scale(1.18)"/>
+    <use href="#fir" transform="translate(716 5) scale(1.42)"/>
+    <path d="M0 108q155-28 309 8 151 16 260-12 84-18 151 5v67H0Z"/>
+  </g>
+  <path fill="url(#water)" d="M94 176q60-50 232-57 121-4 225-5-75 11-20 24 84 13 110 38Z"/>
+  <g fill="none" stroke="#acc0a0" stroke-linecap="round" opacity=".65">
+    <path d="M240 144h34m-55 13h55m145-21h40m-28 8h49m-32 16h47m-160-35h25"/>
+  </g>
+  <path fill="#809e64" d="M388 149q-9 8-32 7-31 0-31-8t31-8q22-1 32 6l-14 2Z"/>
+  <g transform="translate(355 132)" stroke="#263e30" stroke-width="1.6">
+    <path fill="#b9d494" d="M-17 5q0-6 5-8a5.5 5.5 0 0 1 10-2h4a5.5 5.5 0 0 1 10 2q5 2 5 8 0 9-17 9T-17 5Z"/>
+    <path d="M-4 6q4 3 8 0" fill="none" stroke-linecap="round"/>
+    <path d="M-8-2h.1M8-2h.1" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="-11" cy="5" r="1.7" fill="#e69c94" stroke="none"/>
+    <circle cx="11" cy="5" r="1.7" fill="#e69c94" stroke="none"/>
+  </g>
+  <g fill="#efcf87">
+    <use href="#glint" x="285" y="81"/>
+    <use href="#glint" x="391" y="100" transform="rotate(10 391 100)"/>
+    <use href="#glint" x="483" y="87"/>
+    <circle cx="199" cy="117" r="2"/>
+    <circle cx="314" cy="102" r="1.5"/>
+    <circle cx="530" cy="103" r="2"/>
+  </g>
+  <path fill="#213d32" d="M0 148q42-4 113 28H0Zm720-1q-44-4-101 29h101Z"/>
+</svg>

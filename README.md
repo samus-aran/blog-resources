@@ -21,6 +21,9 @@ To build the production site:
 hugo --minify
 ```
 
+The Woodland palette, homepage frog pond and sparkles, and frog favicon live
+outside the Blowfish submodule so theme upgrades stay independent.
+
 ## Publishing
 
 GitHub Actions builds pull requests and publishes changes merged to `master`
