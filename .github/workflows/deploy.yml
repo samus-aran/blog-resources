@@ -1,0 +1,50 @@
+name: Build and deploy blog
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blog-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Initialize Blowfish
+        run: git submodule update --init themes/blowfish
+
+      - name: Install Hugo
+        run: |
+          version=0.170.1
+          base_url="https://github.com/gohugoio/hugo/releases/download/v${version}"
+          package="hugo_extended_${version}_linux-amd64.deb"
+          curl --fail --location --silent --show-error --output "$RUNNER_TEMP/$package" "$base_url/$package"
+          curl --fail --location --silent --show-error --output "$RUNNER_TEMP/hugo_checksums.txt" "$base_url/hugo_${version}_checksums.txt"
+          cd "$RUNNER_TEMP"
+          grep "  ${package}$" hugo_checksums.txt | sha256sum --check
+          sudo dpkg -i "$package"
+
+      - name: Build site
+        run: hugo --minify
+
+      - name: Publish to GitHub Pages repository
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4
+        with:
+          personal_token: ${{ secrets.PAGES_DEPLOY_TOKEN }}
+          external_repository: samus-aran/samus-aran.github.io
+          publish_branch: master
+          publish_dir: ./public
