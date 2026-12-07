@@ -20,3 +20,14 @@ To build the production site:
 ```sh
 hugo --minify
 ```
+
+## Publishing
+
+GitHub Actions builds pull requests and publishes changes merged to `master`
+to `samus-aran/samus-aran.github.io`. The workflow can also be run manually
+from the Actions tab on `master`.
+
+The `PAGES_DEPLOY_TOKEN` repository secret must be a fine-grained personal
+access token with Contents read and write access to
+`samus-aran/samus-aran.github.io`. The token owner must have write access to
+that repository. Renew the secret when the token expires.
