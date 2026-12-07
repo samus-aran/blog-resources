@@ -1,0 +1,25 @@
+locale = "en"
+label = "English"
+weight = 1
+title = "Welcome to nowhere"
+
+[params]
+  displayName = "English"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "Personal website of Ashley Nicolson, open source advocate and community builder."
+
+  [params.author]
+    name = "Ashley Nicolson"
+    email = "ashley@scotlandopensource.com"
+    image = "img/main/profile.jpg"
+    headline = "I love open source and the people powering it."
+    links = [
+      { github = "https://github.com/samus-aran" },
+      { gitlab = "https://gitlab.com/scot-osum/scot-osum.gitlab.io" },
+      { linkedin = "https://www.linkedin.com/in/ashley-nicolson-6b1b8829/" },
+      { twitter = "https://twitter.com/MiniRidley" },
+      { mastodon = "https://fosstodon.org/@samusaran" },
+      { email = "mailto:ashley@scotlandopensource.com" },
+    ]
