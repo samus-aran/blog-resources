@@ -1,0 +1,53 @@
+body {
+  background-image: radial-gradient(ellipse at top, #cbdcba 0%, transparent 42rem);
+}
+
+.dark body {
+  background-image: radial-gradient(ellipse at top, #304a39 0%, transparent 42rem);
+}
+
+.profile-pond {
+  max-width: 36rem;
+  margin: 0.6rem auto 0;
+}
+
+.profile-pond img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0.75rem;
+}
+
+.profile-sparkles {
+  display: flex;
+  justify-content: center;
+  gap: 0.45em;
+  margin-top: 0.35rem;
+  font-size: 1.05rem;
+  text-align: center;
+}
+
+.profile-sparkles span:nth-child(1) {
+  color: #5a8e49;
+}
+
+.profile-sparkles span:nth-child(2) {
+  color: #9674b3;
+}
+
+.profile-sparkles span:nth-child(3) {
+  color: #d39b42;
+}
+
+.dark .profile-sparkles span:nth-child(1) {
+  color: #a0cf86;
+}
+
+.dark .profile-sparkles span:nth-child(2) {
+  color: #c0a3dd;
+}
+
+.dark .profile-sparkles span:nth-child(3) {
+  color: #f1c36d;
+}
